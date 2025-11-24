@@ -1,6 +1,4 @@
-// calculadora-script.js
-// Código responsável por fazer toda a lógica da calculadora funcionar.
-// Escrito para ser fácil de entender, modificar e crescer conforme você precisar.
+// calculadora-de-orcamento
 
 // --- Funções Úteis ---
 // Formata números para o padrão de moeda brasileiro.
