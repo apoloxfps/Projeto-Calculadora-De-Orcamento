@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculadora de Orçamento — Tradução & Interpretação</title>
+  <link rel="shortcut icon" href="imagens/logo-site.png" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <!-- LOGO APLICADA -->
+      <img 
+        src="imagens/logo-site.png" 
+        alt="Logo Dev.Andrade" 
+        class="logo"
+      />
+
+      <div>
+        <h1>Calculadora de Orçamento</h1>
+        <div class="muted">Tradução & Interpretação — Libras</div>
+      </div>
+    </header>
+
+    <main class="card fade-in">
+      <form id="budgetForm">
+        <fieldset>
+          <div class="row">
+            <div class="col">
+              <label>Tipo de Serviço</label>
+              <select id="serviceType">
+                <option value="interpretacao">Interpretação</option>
+                <option value="traducao">Tradução</option>
+              </select>
+            </div>
+            <div class="small">
+              <label>Cliente (opcional)</label>
+              <input id="client" type="text" placeholder="Nome do cliente" />
+            </div>
+          </div>
+
+          <div id="interpretationFields" class="section">
+            <hr>
+            <div class="row">
+              <div class="col">
+                <label>Nome do Evento</label>
+                <input id="eventName" type="text" />
+              </div>
+              <div class="small">
+                <label>Tipo do Evento</label>
+                <select id="eventType">
+                  <option value="juridico">Jurídico</option>
+                  <option value="educacao">Educação</option>
+                  <option value="artistico">Artístico/Cultural</option>
+                  <option value="videoconferencia">Vídeo Conferência</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="small">
+                <label>Tempo do Evento (min)</label>
+                <input id="eventMinutes" type="number" min="1" value="60" />
+              </div>
+              <div class="col">
+                <label>Endereço</label>
+                <input id="address" type="text" />
+              </div>
+              <div class="small">
+                <label>Ficará Gravado?</label>
+                <select id="recorded">
+                  <option value="nao">Não</option>
+                  <option value="sim">Sim</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div id="translationFields" class="section hidden">
+            <hr>
+            <div class="row">
+              <div class="col">
+                <label>Título do Material</label>
+                <input id="materialTitle" type="text" />
+              </div>
+              <div class="small">
+                <label>Tipo</label>
+                <select id="materialType">
+                  <option value="videobook">VideoBook</option>
+                  <option value="programa_tv">Programa de TV</option>
+                  <option value="propaganda">Propaganda</option>
+                  <option value="filme">Filme</option>
+                  <option value="documentario">Documentário</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="small">
+                <label>Tempo do Vídeo (min)</label>
+                <input id="videoMinutes" type="number" min="1" value="1" />
+              </div>
+              <div class="small">
+                <label>Legendagem?</label>
+                <select id="captioning">
+                  <option value="nao">Não</option>
+                  <option value="sim">Sim</option>
+                </select>
+              </div>
+              <div class="small">
+                <label>Edição</label>
+                <select id="editing">
+                  <option value="simples">Simples</option>
+                  <option value="completa">Completa</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col">
+                <label>Descrição (opcional)</label>
+                <textarea id="description" rows="3"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" id="calculateBtn">Calcular</button>
+            <button type="reset" class="secondary" id="resetBtn">Limpar</button>
+          </div>
+        </fieldset>
+      </form>
+
+      <div id="result" class="result hidden slide-up"></div>
+    </main>
+
+    <footer class="muted">
+      <p>Site criado por <strong>Dev.Andrade</strong> | Referência: <strong>Febrapils</strong> — tabela de honorários</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
